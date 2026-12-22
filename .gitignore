@@ -1,0 +1,7 @@
+devCpp/main.exe
+devCpp/gmon.out
+*.exe
+*.out
+*.o
+*.obj
+node_modules/
