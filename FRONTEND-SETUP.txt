@@ -1,0 +1,33 @@
+P11 ELEVATOR SCHEDULER - QUICK SETUP
+
+BACKEND:
+1. Open devCpp/ElevatorScheduler.dev in Dev-C++.
+2. Press F9 to compile.
+3. Press F10 to run.
+4. Enter 1-100 requests.
+5. For every request enter:
+   Source Floor (0-9)
+   Destination Floor (0-9)
+   Passenger Count (1-6)
+   Arrival Time in seconds (0 or later)
+6. A request with 7 or more passengers is REJECTED in full. It is never split.
+7. The program writes requests.txt, simulation_log.txt, simulation_log.csv,
+   results.txt, simulation_history.json, elevator_state.txt and counters.
+
+FRONTEND:
+1. Open the project root folder in VS Code.
+2. Choose Terminal > New Terminal.
+3. Run: node server.js
+4. Keep the terminal open.
+5. Open http://localhost:3000 in Chrome.
+6. Run the C++ simulation, then refresh the dashboard.
+7. The dashboard loads the CSV automatically through the local Node API.
+Do not use Live Server. Manual CSV upload is not required.
+
+NOTES:
+- Request Time is simulation seconds, not Windows wall-clock time.
+- Each floor movement takes one simulated second.
+- Each elevator carries no more than 6 passengers.
+- FCFS is the arrival-order baseline.
+- Direction mode combines suitable same-direction stops where capacity allows.
+- If neither elevator can fit a waiting group, that request remains pending.
