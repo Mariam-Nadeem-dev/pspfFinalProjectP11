@@ -1,0 +1,124 @@
+
+========== FCFS RESULTS ==========
+Run ID: 1
+Total Requests: 2
+Completed Requests: 2
+Pending Requests: 0
+Average Passenger Waiting Time: 2.60
+Total Floors Travelled: 17
+Simulation Time: 11 seconds
+Elevator 1 Final Floor: 9
+Elevator 2 Final Floor: 8
+
+========== DIRECTION RESULTS ==========
+Run ID: 1
+Total Requests: 2
+Completed Requests: 2
+Pending Requests: 0
+Average Passenger Waiting Time: 0.80
+Total Floors Travelled: 9
+Simulation Time: 9 seconds
+Elevator 1 Final Floor: 9
+Elevator 2 Final Floor: 0
+
+========== FCFS RESULTS ==========
+Run ID: 2
+Total Requests: 2
+Completed Requests: 2
+Pending Requests: 0
+Average Passenger Waiting Time: 7.50
+Total Floors Travelled: 27
+Simulation Time: 16 seconds
+Elevator 1 Final Floor: 9
+Elevator 2 Final Floor: 3
+
+========== DIRECTION RESULTS ==========
+Run ID: 2
+Total Requests: 2
+Completed Requests: 2
+Pending Requests: 0
+Average Passenger Waiting Time: 1.50
+Total Floors Travelled: 15
+Simulation Time: 9 seconds
+Elevator 1 Final Floor: 3
+Elevator 2 Final Floor: 9
+
+================ FCFS VS DIRECTION COMPARISON ================
+Metric                        FCFS              Direction-Based
+---------------------------------------------------------------
+Total Requests                2                 2
+Completed Requests            2                 2
+Pending Requests              0                 0
+Average Waiting Time          7.50              1.50
+Total Floors Travelled        27                15
+Simulation Time               16                9
+Elevator 1 Floors Travelled   14                6
+Elevator 2 Floors Travelled   13                9
+
+========== FCFS RESULTS ==========
+Run ID: 3
+Total Requests: 2
+Completed Requests: 2
+Pending Requests: 0
+Average Passenger Waiting Time: 2.00
+Total Floors Travelled: 12
+Simulation Time: 15 seconds
+Elevator 1 Final Floor: 6
+Elevator 2 Final Floor: 0
+
+========== DIRECTION RESULTS ==========
+Run ID: 3
+Total Requests: 2
+Completed Requests: 2
+Pending Requests: 0
+Average Passenger Waiting Time: 2.00
+Total Floors Travelled: 12
+Simulation Time: 15 seconds
+Elevator 1 Final Floor: 6
+Elevator 2 Final Floor: 0
+
+================ FCFS VS DIRECTION COMPARISON ================
+Metric                        FCFS              Direction-Based
+---------------------------------------------------------------
+Total Requests                2                 2
+Completed Requests            2                 2
+Pending Requests              0                 0
+Average Waiting Time          2.00              2.00
+Total Floors Travelled        12                12
+Simulation Time               15                15
+Elevator 1 Floors Travelled   3                 3
+Elevator 2 Floors Travelled   9                 9
+
+========== FCFS RESULTS ==========
+Run ID: 4
+Total Requests: 3
+Completed Requests: 3
+Pending Requests: 0
+Average Passenger Waiting Time: 2.36
+Total Floors Travelled: 12
+Simulation Time: 10 seconds
+Elevator 1 Final Floor: 3
+Elevator 2 Final Floor: 5
+
+========== DIRECTION RESULTS ==========
+Run ID: 4
+Total Requests: 3
+Completed Requests: 3
+Pending Requests: 0
+Average Passenger Waiting Time: 2.36
+Total Floors Travelled: 12
+Simulation Time: 10 seconds
+Elevator 1 Final Floor: 3
+Elevator 2 Final Floor: 5
+
+================ FCFS VS DIRECTION COMPARISON ================
+Metric                        FCFS              Direction-Based
+---------------------------------------------------------------
+Total Requests                3                 3
+Completed Requests            3                 3
+Pending Requests              0                 0
+Average Waiting Time          2.36              2.36
+Total Floors Travelled        12                12
+Simulation Time               10                10
+Elevator 1 Floors Travelled   7                 7
+Elevator 2 Floors Travelled   5                 5
